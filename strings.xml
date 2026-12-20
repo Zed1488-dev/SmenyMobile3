@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Учёт смен</string>
+    <string name="title_shifts">Журнал смен</string>
+    <string name="title_employees">Итоги по сотрудникам</string>
+    <string name="subtitle_login">АО «БЭМЗ» · вход табельщика</string>
+
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="btn_login">Войти</string>
+
+    <string name="prev">‹</string>
+    <string name="next">›</string>
+    <string name="hint_search">Поиск: ФИО, табельный № или № смены</string>
+    <string name="status_all">Все</string>
+    <string name="empty_day">Смен за этот день нет</string>
+    <string name="new_shift">Новая смена</string>
+    <string name="menu_employees">Итоги по сотрудникам</string>
+    <string name="menu_logout">Выход</string>
+
+    <string name="hint_date">Дата смены</string>
+    <string name="label_employee">Сотрудник</string>
+    <string name="label_section">Участок</string>
+    <string name="label_schedule">График</string>
+    <string name="hint_start">Начало смены</string>
+    <string name="hint_end">Окончание смены</string>
+    <string name="hint_break">Перерыв, мин</string>
+    <string name="label_attendance">Явка</string>
+    <string name="label_substitute">Подмена (кого заменяет)</string>
+    <string name="hint_note">Примечание</string>
+    <string name="calc_title">Расчёт смены</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_issue">Выдать смену</string>
+    <string name="btn_close">Закрыть смену</string>
+    <string name="btn_cancel_shift">Отменить смену</string>
+    <string name="read_only">Только просмотр</string>
+</resources>

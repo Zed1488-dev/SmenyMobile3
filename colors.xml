@@ -1,0 +1,14 @@
+<resources>
+    <color name="primary">#283593</color>
+    <color name="primary_dark">#1A237E</color>
+    <color name="accent">#FFB300</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="bar_bg">#E8EAF6</color>
+    <color name="error">#C62828</color>
+    <color name="status_draft_bg">#E0E0E0</color>
+    <color name="status_issued_bg">#BBDEFB</color>
+    <color name="status_closed_bg">#C8E6C9</color>
+    <color name="status_cancelled_bg">#FFCDD2</color>
+    <color name="overtime">#B71C1C</color>
+    <color name="undertime">#0D47A1</color>
+</resources>
